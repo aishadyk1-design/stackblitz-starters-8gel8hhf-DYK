@@ -1,0 +1,166 @@
+/* ===== General ===== */
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#eef3f8;
+  color:#333;
+}
+
+/* ===== Navigation ===== */
+nav{
+  background:#2563eb;
+  padding:15px;
+  text-align:center;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+  font-size:18px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#ffd43b;
+}
+
+/* ===== Header ===== */
+header{
+  text-align:center;
+  padding:30px 20px;
+}
+
+header h1{
+  color:#1e3a8a;
+  font-size:40px;
+}
+
+/* ===== Input ===== */
+input{
+  width:280px;
+  padding:12px;
+  display:block;
+  margin:15px auto;
+  border:2px solid #2563eb;
+  border-radius:8px;
+  font-size:16px;
+}
+
+/* ===== Buttons ===== */
+button{
+  display:block;
+  margin:10px auto;
+  padding:12px 25px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:16px;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#1d4ed8;
+  transform:scale(1.05);
+}
+
+/* ===== Greeting ===== */
+#greeting{
+  text-align:center;
+  color:green;
+  font-size:20px;
+  font-weight:bold;
+}
+
+/* ===== Sections ===== */
+section{
+  width:80%;
+  max-width:700px;
+  margin:20px auto;
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+section h2{
+  color:#2563eb;
+  border-bottom:2px solid #2563eb;
+  padding-bottom:8px;
+}
+
+/* ===== Footer ===== */
+footer{
+  background:#2563eb;
+  color:white;
+  text-align:center;
+  padding:15px;
+  margin-top:30px;
+}
+
+img{
+  width:200px;
+  height:200px;
+  display:block;
+  margin:20px auto;
+  border-radius:15px;
+}
+
+.login-box{
+  width:400px;
+  margin:40px auto;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.2);
+  text-align:center;
+}
+h1{
+  color:#2563eb;
+  font-size:32px;
+  margin-bottom:20px;
+}
+p{
+    color:#555;
+    font-size:18px;
+}
+/* Dark Mode */
+.dark-mode{
+  background-color:#1e1e1e;
+  color:white;
+}
+
+.dark-mode nav{
+  background-color:#111;
+}
+
+.dark-mode section{
+  background-color:#333;
+  color:white;
+}
+
+.dark-mode footer{
+  background-color:#111;
+}
+
+.dark-mode h1,
+.dark-mode h2{
+  color:#66b3ff;
+}
+
+.dark-mode p{
+  color:white;
+}
+
+.dark-mode input{
+  background-color:#444;
+  color:white;
+}
+
+.dark-mode button{
+  background-color:#555;
+  color:white;
+}
